@@ -1,0 +1,151 @@
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 30px;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #eef5ea;
+  margin: 0;
+}
+
+.groupTitle {
+  margin-top: 30px;
+  margin-bottom: 15px;
+  color: #355e3b;
+}
+
+.searchSection {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.searchSection h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #355e3b;
+  margin-bottom: 24px;
+}
+
+.searchControls {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.searchInput {
+  width: 500px;
+  padding: 14px 18px;
+  border: 2px solid #568259;
+  border-radius: 12px;
+  font-size: 16px;
+}
+
+.searchButton {
+  padding: 12px 20px;
+  background: #568259;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.searchButton:hover {
+  background: #467046;
+}
+
+.viewSelect {
+  padding: 14px;
+  align-items: center;
+  border-radius: 8px;
+  border: 2px solid #568259;
+  font-size: 16px;
+}
+
+.pagination {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  align-items: center;
+}
+
+.pagination button {
+background-color: #568259;
+color: white;
+border: none;
+border-radius: 10px;
+padding: 10px 18px;
+font-size: 15px;
+font-weight: 600;
+cursor: pointer;
+transition: 0.2s;
+}
+
+.pagination button:hover {
+background-color: #467046;
+}
+.pagination button:disabled {
+background-color: #b8c7b5;
+cursor: not-allowed;
+}
+
+.pageSizeInput {
+  padding: 14px;
+  border: 2px solid #568259;
+  border-radius: 8px;
+  font-size: 16px;
+  align-items: center;
+}
+
+.resultsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.bookCard {
+  background: #ffffff;
+  border-left: 6px solid #5b8c5a;
+  border-radius: 14px;
+  padding: 18px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.10);
+  transition: 0.2s;
+}
+
+.bookCard:hover {
+  transform: translateY(-4px);
+}
+
+.bookCard h3 {
+  font-size: 1.25rem;
+  color: #2f4f2f;
+  margin-bottom: 10px;
+  line-height: 1.4;
+}
+
+.bookCard p {
+  color: #666;
+}
+
+.author {
+  font-size: 1rem;
+  color: #555;
+  margin-bottom: 6px;
+}
+
+.language {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #6b8f71;
+  text-transform: uppercase;
+}
+
+.description {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #555;
+  line-height: 1.5;
+}
